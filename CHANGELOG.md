@@ -5,6 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
+### Changed
+- A new task no longer overwrites an existing `TASK.md` from another task: the old file is renamed to `TASK-<slug>.md` first.
+- Non-interactive runs (CI, scripts, headless mode) skip the name prefix instead of asking for a name.
 
 ## [1.2.0] - 2026-06-22
 ### Changed

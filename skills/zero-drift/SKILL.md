@@ -31,6 +31,8 @@ Run these in order, stop at the first hit:
    > "What's your name? I'll use it throughout our session."
    Store the answer for the rest of the session.
 
+In a non-interactive run (CI, scripts, headless mode) there is nobody to answer. Never block on the question: skip the name prefix and keep following Rule 2.
+
 ### Format
 
 ```
@@ -59,6 +61,8 @@ Create `TASK.md` when the user starts something specific:
 - Any session where the work has a name and a goal
 
 If a `TASK.md` already exists in the project root, **read it before doing anything else in that task**.
+
+If the existing `TASK.md` is about a **different** task, never overwrite it or append to it. Rename it to `TASK-<slug>.md`, where `<slug>` is its task name in kebab-case (from the `# TASK: [Task Name]` line), then create the new `TASK.md`. To go back to an archived task, the user asks for it by name, and the files swap the same way: the current `TASK.md` becomes `TASK-<slug>.md`, and the named archive becomes `TASK.md`.
 
 ### When NOT to auto-read
 
@@ -166,6 +170,8 @@ Or paste the full SKILL.md content directly into your CLAUDE.md.
 | Name found in git config | Use it immediately |
 | New task starts | Create TASK.md |
 | Task already has TASK.md | Read it first |
+| Existing TASK.md is for a different task | Rename it to `TASK-<slug>.md`, then create `TASK.md` |
+| Non-interactive run, no name found | Skip the name prefix, never ask |
 | New session, same task | Wait for explicit "read TASK.md" |
 | After every meaningful prompt | Update TASK.md log + Current State |
 | Claiming "fixed / works" | Only in Log with raw proof (command + output + exit code) |
