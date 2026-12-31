@@ -15,6 +15,8 @@ Replies open with your name. Tasks keep a `TASK.md` that the next session resume
 
 [The problem](#the-problem) · [Quick start](#quick-start) · [The two rules](#the-two-rules) · [How it works](#how-it-works) · [Install](#install) · [FAQ](#faq)
 
+<img src=".github/social-preview.png" alt="zero-drift: Long AI sessions that stay on track." width="860">
+
 </div>
 
 ---
