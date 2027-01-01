@@ -15,6 +15,8 @@ Las respuestas abren con tu nombre. Las tareas guardan un `TASK.md` desde el que
 
 [El problema](#el-problema) · [Inicio rápido](#inicio-rápido) · [Las dos reglas](#las-dos-reglas) · [Cómo funciona](#cómo-funciona) · [Instalación](#instalación) · [Preguntas frecuentes](#preguntas-frecuentes)
 
+<img src=".github/social-preview.png" alt="zero-drift: Long AI sessions that stay on track." width="860">
+
 </div>
 
 ---
